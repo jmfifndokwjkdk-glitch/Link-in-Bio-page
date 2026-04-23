@@ -1,0 +1,154 @@
+/* خلفية */
+body {
+  margin: 0;
+  font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('1.jpg');
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* البطاقة */
+.profile-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(4px);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  width: 90%;
+  max-width: 450px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+}
+
+/* الصورة */
+.avatar img {
+  width: 100px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #0f455e;
+  margin-bottom: 15px;
+}
+
+/* الاسم */
+h1 {
+  font-size: 2.2em;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: #00aaff;
+  text-shadow: 0 0 15px #00aaff;
+  letter-spacing: 3px;
+}
+
+p {
+  margin: 4px 0;
+  font-size: 1em;
+  opacity: 0.9;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  color: #a0d8ff;
+}
+
+/* الأزرار */
+.links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 20px 0;
+  justify-items: center;
+}
+
+.links .tik {
+  grid-column: 1 / -1;
+  justify-self: center;
+  
+}
+
+.links .icon-link {
+  text-decoration: none;
+  background: rgba(0, 170, 255, 0.25);
+  color: #00aaff;
+  border: 1px solid #4e2c2c;
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-weight: 500;
+  font-size: 0.9em;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+  backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.links .icon-link i {
+  font-size: 1.3em !important;
+}
+
+.links .icon-link:hover {
+  background: rgba(0, 170, 255, 0.5);
+  color: #fff;
+  box-shadow: 0 0 25px rgba(0, 170, 255, 0.6);
+  transform: translateY(-3px) scale(1.02);
+}
+
+/* CTA */
+.cta {
+  margin-top: 25px;
+}
+
+.cta button {
+  background: rgba(0, 170, 255, 0.2);
+  border: 2px solid #00aaff;
+  color: #00aaff;
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1em;
+  cursor: pointer;
+  transition: 0.3s ease;
+  letter-spacing: 1.5px;
+  backdrop-filter: blur(12px);
+  font-family: inherit;
+}
+
+.cta button:hover {
+  background: #00aaff;
+  color: #000;
+  box-shadow: 0 0 30px rgba(0, 170, 255, 0.8);
+  transform: translateY(-4px);
+}
+
+/* موبايل */
+@media (max-width: 480px) {
+  .profile-card {
+    width: 95%;
+    max-width: none;
+    padding: 18px;
+  }
+  h1 { 
+    font-size: 1.8em; 
+  }
+  .avatar img {
+    width: 85px;
+    height: 105px;
+  }
+  .links {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+  .links .icon-link { 
+    font-size: 0.95em; 
+    padding: 12px 16px; 
+  }
+  .cta button {
+    padding: 12px 22px;
+  }
+}
